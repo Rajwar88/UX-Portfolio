@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaySafe Case Study — Prakash Rajwar</title>
+  <meta name="description" content="UX Content Design case study on designing accessible mobile payments (P2P) for older adults. Focus on microcopy, error messaging, and terminology standards.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="../css/style.css">
+  
+  <!-- Persistent Theme Styling Script (Prevents theme flash) -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- --- Header / Navbar --- -->
+  <header>
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" aria-label="Prakash Rajwar home">
+        Prakash Rajwar<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="../index.html#projects" class="nav-link">Projects</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- Case Study Hero Section --- -->
+  <section class="project-detail-hero">
+    <div class="container">
+      <a href="../index.html#projects" class="back-link">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+        </svg>
+        Back to Projects
+      </a>
+      
+      <p class="hero-subtitle" style="margin-bottom: 0.5rem;">UX Writing Case Study</p>
+      <h1 class="hero-title" style="font-size: 3rem; margin-bottom: 1.5rem;">PaySafe: Reimagining payment error messages for older adults</h1>
+      <p class="hero-description" style="font-size: 1.2rem; max-width: 800px; margin-bottom: 0;">How I restructured interactive microcopy, simplified technical terminology, and rewrote form validations to help users aged 60+ transact confidently.</p>
+      
+      <div class="project-meta-strip">
+        <div>
+          <div class="meta-item-title">Role</div>
+          <div class="meta-item-value">Senior UX Content Designer</div>
+        </div>
+        <div>
+          <div class="meta-item-title">Duration</div>
+          <div class="meta-item-value">4 Months (2026)</div>
+        </div>
+        <div>
+          <div class="meta-item-title">Core Focus</div>
+          <div class="meta-item-value">Error Copy & Guided Workflows</div>
+        </div>
+        <div>
+          <div class="meta-item-title">Key Outcome</div>
+          <div class="meta-item-value">-45% Input Error Rate</div>
+        </div>
+      </div>
+      
+      <div class="project-hero-image-wrapper">
+        <img src="../assets/paysafe.png" alt="PaySafe Fintech App UI Visual Mockup" class="project-hero-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Case Study Body --- -->
+  <div class="container case-study-body">
+    <div class="case-study-grid">
+      
+      <!-- Sticky Sidebar Navigation -->
+      <aside class="case-study-sidebar">
+        <nav class="case-study-nav" aria-label="Case Study Outline">
+          <a href="#overview" class="cs-nav-link active">1. Overview</a>
+          <a href="#research" class="cs-nav-link">2. Research & Insights</a>
+          <a href="#ideation" class="cs-nav-link">3. Design Ideation</a>
+          <a href="#testing" class="cs-nav-link">4. Usability Testing</a>
+          <a href="#solution" class="cs-nav-link">5. Final Solution & Impact</a>
+        </nav>
+      </aside>
+
+      <!-- Main Case Study Content -->
+      <main class="case-study-content">
+        
+        <!-- Section 1: Overview -->
+        <section id="overview">
+          <h2 class="case-study-section-title">1. Overview</h2>
+          <p>As retail banks reduce physical branch locations, elderly users are pushed toward mobile interfaces. However, fintech applications frequently use dense financial terms and warning messages that confuse older users.</p>
+          <p><strong>The Challenge:</strong> PaySafe users aged 60+ had high transaction anxieties. Our data logs showed a cluster of input failures during credit card inputs and routing selections, resulting in an overflow of support calls from seniors who felt they had lost their funds.</p>
+          <p><strong>The Goal:</strong> Audit and rewrite in-app error feedback, establish accessible copywriting standards, and simplify the terminology to lower input errors.</p>
+        </section>
+
+        <!-- Section 2: Research & Insights -->
+        <section id="research">
+          <h2 class="case-study-section-title">2. Research & Insights</h2>
+          <p>I led a content audit of 45 interface screens and observed 15 seniors in moderated usage sessions. I mapped technical terminology to identify where users experienced confusion.</p>
+          
+          <div class="cs-quote">
+            "The screen says 'Transaction Refused: Insufficient Ledger Balance'. I don't know what ledger balance means. Did they lock my checkbook?"
+            <br>— Linda, 71, Usability Test Participant
+          </div>
+
+          <p>Key findings from the text and research audit:</p>
+          <ul>
+            <li><strong>Obfuscated Bank Terminology:</strong> Terms like "Ledger Balance", "Routing Transit Number", and "P2P Gateway Execution" created cognitive barriers.</li>
+            <li><strong>Vague Error Microcopy:</strong> When a user mistyped a recipient's phone number, the app showed a generic "Invalid Input Parameters" warning instead of telling them what went wrong.</li>
+            <li><strong>Irreversibility Fear:</strong> A lack of contextual confirmation text caused users to freeze, fearing that clicking "Send" would permanently lose their money.</li>
+          </ul>
+        </section>
+
+        <!-- Section 3: Design Ideation -->
+        <section id="ideation">
+          <h2 class="case-study-section-title">3. Design Ideation</h2>
+          <p>I collaborated with UX Designers in Figma to restructure the copywriting hierarchy. We designed a clear, conversational three-step onboarding flow and focused on rewriting the form help text.</p>
+          
+          <div class="cs-image-box">
+            <img src="../assets/paysafe.png" alt="Progressive screen and accessible copy layouts">
+            <div class="cs-image-caption">Figure 1: UI copywriting changes emphasizing plain English, validation states, and helpful tooltips.</div>
+          </div>
+          
+          <p>We designed and implemented the following UX Content fixes:</p>
+          <ul>
+            <li><strong>Simplified Technical English (STE):</strong> Replaced "Ledger Balance" with "Available Balance" and "Routing Transit Number" with "9-Digit Routing Number (printed on your checks)."</li>
+            <li><strong>Contextual Error Help:</strong> Wrote real-time, constructive errors. For example: *"The phone number you typed is missing a digit. Please check it and try again."*</li>
+            <li><strong>Confirming Transactions:</strong> Added a summary receipt screen detailing the recipient's name and photo, explicitly stating: *"You can cancel this transfer within 10 seconds if you made a mistake."*</li>
+          </ul>
+        </section>
+
+        <!-- Section 4: Usability Testing -->
+        <section id="testing">
+          <h2 class="case-study-section-title">4. Usability Testing</h2>
+          <p>I coordinated remote testing sessions with 8 participants to evaluate the rewritten microcopy. We compared the task performance of the legacy terminology against our new STE content.</p>
+          <p>The testing showed that renaming inputs and rewriting error logs decreased transaction time by 32%. Users understood the errors immediately and corrected their mistakes without calling support channels.</p>
+        </section>
+
+        <!-- Section 5: Final Solution & Impact -->
+        <section id="solution">
+          <h2 class="case-study-section-title">5. Final Solution & Impact</h2>
+          <p>The revised PaySafe app launched with the new microcopy rules, helpful tooltips, and confirmation checks. By focusing on copy accessibility, we resolved core user pain points.</p>
+          
+          <p><strong>Quantifiable Results:</strong></p>
+          <ul>
+            <li><strong>-45% Input Error Rate:</strong> Clear descriptions prevented typing errors.</li>
+            <li><strong>+60% User Confidence Score:</strong> Post-task surveys indicated strong emotional security during payments.</li>
+            <li><strong>15% Support Ticket Deflection:</strong> Substantially lowered call volume from seniors experiencing error logs.</li>
+            <li><strong>Compliance Standards:</strong> Successfully passed WCAG 2.2 accessibility readability checks.</li>
+          </ul>
+          
+          <div style="margin-top: 4rem;">
+            <a href="../index.html#projects" class="btn btn-secondary">
+              Back to Homepage
+            </a>
+          </div>
+        </section>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- --- Footer --- -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-copyright">
+        &copy; 2026 Prakash Rajwar. All rights reserved. Designed for professional portfolios.
+      </div>
+      <div style="font-size: 0.9rem; color: var(--text-muted);">
+        Built with static HTML, CSS & Vanilla JS. Hosted on GitHub Pages.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prakash Rajwar — Senior UX Content Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Prakash Rajwar, Senior UX Content Designer specializing in in-product writing, onboarding journeys, copy governance, and AI-assisted content operations.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Persistent Theme Styling Script (Prevents layout/theme flash) -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- --- Header / Navbar --- -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo" aria-label="Prakash Rajwar home">
+        Prakash Rajwar<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <!-- Sun Icon for Dark Mode -->
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon for Light Mode -->
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Drawer Toggle Button -->
+        <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- Hero Section --- -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="hero-subtitle">Senior UX Content Designer</p>
+        <h1 class="hero-title">Where language meets <span>interaction</span> and logic.</h1>
+        <p class="hero-description">I design intuitive in-product content, UI microcopy, onboarding flows, and style systems that turn complex enterprise workflows into simple, user-centric software.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            View Work
+            <svg class="btn-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Get in touch</a>
+        </div>
+      </div>
+      
+      <!-- Premium CSS Visual Graphics (Micro-mockups) -->
+      <div class="hero-visual">
+        <div class="hero-shape-container">
+          <div class="hero-shape"></div>
+          
+          <!-- Mockup Card 1 (Analytics card) -->
+          <div class="hero-mockup-card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+              <div style="display: flex; gap: 0.5rem; align-items: center;">
+                <div class="mock-circle"></div>
+                <div>
+                  <div class="mock-bar short" style="margin-bottom: 3px; background-color: var(--text-primary); opacity: 0.8;"></div>
+                  <div class="mock-bar short" style="width: 25px; margin-bottom: 0;"></div>
+                </div>
+              </div>
+              <span style="font-size: 0.75rem; font-weight: 600; color: #10b981; background-color: rgba(16,185,129,0.1); padding: 2px 6px; border-radius: 4px;">+40%</span>
+            </div>
+            <div class="mock-bar long"></div>
+            <div class="mock-bar medium"></div>
+            <div class="mock-bar short"></div>
+            <div style="margin-top: 1.5rem; display: flex; gap: 4px; align-items: flex-end; height: 40px;">
+              <div style="flex-grow: 1; height: 30%; background-color: var(--border-color); border-radius: 2px;"></div>
+              <div style="flex-grow: 1; height: 55%; background-color: var(--border-color); border-radius: 2px;"></div>
+              <div style="flex-grow: 1; height: 40%; background-color: var(--border-color); border-radius: 2px;"></div>
+              <div style="flex-grow: 1; height: 80%; background-color: var(--accent); border-radius: 2px; box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.5);"></div>
+              <div style="flex-grow: 1; height: 60%; background-color: var(--border-color); border-radius: 2px;"></div>
+              <div style="flex-grow: 1; height: 95%; background-color: var(--accent); border-radius: 2px; box-shadow: 0 0 10px rgba(var(--accent-rgb), 0.5);"></div>
+            </div>
+          </div>
+          
+          <!-- Mockup Card 2 (User details) -->
+          <div class="hero-mockup-card-2">
+            <div class="mock-bar short" style="height: 12px; background-color: var(--accent); opacity: 0.2; margin-bottom: 1rem;"></div>
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 1rem;">
+              <div style="width: 8px; height: 8px; border-radius: 50%; background-color: #10b981;"></div>
+              <div class="mock-bar medium" style="margin-bottom: 0;"></div>
+            </div>
+            <div class="mock-bar long"></div>
+            <div class="mock-bar short" style="width: 50%;"></div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Selected Case Studies Section --- -->
+  <section id="projects" class="fade-in">
+    <div class="container">
+      <h2 class="section-title">Selected Case Studies</h2>
+      <p class="section-subtitle">A collection of content-driven and metrics-backed projects demonstrating how interface language and onboarding flows solve complex product problems.</p>
+      
+      <div class="projects-grid">
+        
+        <!-- Case Study Card 1: PaySafe -->
+        <article class="project-card">
+          <div class="project-img-wrapper">
+            <span class="project-card-badge">UX Writing / Accessibility</span>
+            <img src="assets/paysafe.png" alt="PaySafe Fintech App UI Visual Mockup" class="project-img" loading="lazy">
+          </div>
+          <div class="project-card-content">
+            <div class="project-card-meta">
+              <span>Role: Lead Content Designer</span>
+              <span>Year: 2026</span>
+            </div>
+            <h3 class="project-card-title">PaySafe: Reimagining payment error messages for older adults</h3>
+            <p class="project-card-summary">Bridging the technology adoption gap for elderly cohorts by redesigning error messaging, input assistance, and transactional microcopy patterns using Simplified English rules.</p>
+            
+            <div class="project-grid-details">
+              <div class="project-detail-box">
+                <h4>Challenge</h4>
+                <p>Anxiety-inducing error alerts and input fatigue</p>
+              </div>
+              <div class="project-detail-box">
+                <h4>Outcome</h4>
+                <p>-45% input error rate, +60% confidence score</p>
+              </div>
+            </div>
+            
+            <a href="projects/fintech-app.html" class="project-card-link" aria-label="Read PaySafe Case Study">
+              Read Case Study
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Study Card 2: Pulse Wearable -->
+        <article class="project-card">
+          <div class="project-img-wrapper">
+            <span class="project-card-badge">Content Strategy / Wearables</span>
+            <img src="assets/pulse.png" alt="Pulse Health Wearable UI Visual Mockup" class="project-img" loading="lazy">
+          </div>
+          <div class="project-card-content">
+            <div class="project-card-meta">
+              <span>Role: UX Content Specialist</span>
+              <span>Year: 2025</span>
+            </div>
+            <h3 class="project-card-title">Pulse: Designing calming contextual copy for health wearables</h3>
+            <p class="project-card-summary">Establishing a visual and copy hierarchy for bio-telemetry alerts. Standardized tooltips and localized terminology guidelines to prevent warning-induced client anxiety.</p>
+            
+            <div class="project-grid-details">
+              <div class="project-detail-box">
+                <h4>Challenge</h4>
+                <p>Alert fatigue from complex medical indicators</p>
+              </div>
+              <div class="project-detail-box">
+                <h4>Outcome</h4>
+                <p>92% satisfaction, -70% panic alerts</p>
+              </div>
+            </div>
+            
+            <a href="projects/health-tracker.html" class="project-card-link" aria-label="Read Pulse Case Study">
+              Read Case Study
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Study Card 3: ZenShop Checkout -->
+        <article class="project-card">
+          <div class="project-img-wrapper">
+            <span class="project-card-badge">UX Writing / CRO</span>
+            <img src="assets/zenshop.png" alt="ZenShop Mobile Checkout UI Visual Mockup" class="project-img" loading="lazy">
+          </div>
+          <div class="project-card-content">
+            <div class="project-card-meta">
+              <span>Role: Product Content Lead</span>
+              <span>Year: 2025</span>
+            </div>
+            <h3 class="project-card-title">ZenShop: Optimizing checkout conversions with microcopy</h3>
+            <p class="project-card-summary">Redesigning mobile e-commerce checkout forms using behavioral copywriting and clear input messaging, resolving formatting errors and hidden pricing surprises.</p>
+            
+            <div class="project-grid-details">
+              <div class="project-detail-box">
+                <h4>Challenge</h4>
+                <p>Abandoned cart drop-offs from input friction</p>
+              </div>
+              <div class="project-detail-box">
+                <h4>Outcome</h4>
+                <p>-35% cart abandonment, +18% overall sales</p>
+              </div>
+            </div>
+            
+            <a href="projects/ecommerce-checkout.html" class="project-card-link" aria-label="Read ZenShop Case Study">
+              Read Case Study
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- About Section --- -->
+  <section id="about" class="fade-in">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Bridging the gap between user experience, documentation architecture, and digital interfaces.</p>
+      
+      <div class="about-grid">
+        <div>
+          <h3 class="about-me-intro">Designing with clear intent, crafting with logic.</h3>
+          <p class="about-me-text">I am a **Senior UX Content Designer and UX Writer** with over 11 years of experience building intuitive in-product copy systems, UI texts, onboarding workflows, and guided experiences for enterprise software and B2B SaaS platforms.</p>
+          <p class="about-me-text">My focus is on microcopy governance, API documentation, modular content architectures, and aligning cross-functional teams in Figma, Git, and Jira. I leverage AI-first operations to scale UI content consistency while keeping WCAG accessibility criteria at the core of all design validation processes.</p>
+          
+          <div class="skills-container">
+            <h4 class="skills-title">Core Competencies</h4>
+            <div class="skills-grid">
+              <span class="skill-tag">UX Writing & Microcopy</span>
+              <span class="skill-tag">In-Product Content Design</span>
+              <span class="skill-tag">Onboarding Flows</span>
+              <span class="skill-tag">Style Guides & Governance</span>
+              <span class="skill-tag">Figma Collaboration</span>
+              <span class="skill-tag">Information Architecture</span>
+              <span class="skill-tag">GenAI Prompt Engineering</span>
+              <span class="skill-tag">Accessibility (WCAG)</span>
+              <span class="skill-tag">Single-Source (XML/DITA)</span>
+              <span class="skill-tag">API Documentation</span>
+              <span class="skill-tag">Markdown & Git</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="about-me-intro" style="margin-left: 2rem; margin-bottom: 2rem;">Professional Journey</h3>
+          <div class="experience-timeline">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">10/2025 — Present</div>
+              <h4 class="timeline-title">Senior UX Content Designer (AI Operations Lead)</h4>
+              <div class="timeline-company">BigID Inc.</div>
+              <p class="timeline-desc">Spearheading AI-first writing workflows using LLMs to automate microcopy consistency, cutting UI content mockup cycles by 40%. Directing runbook and key-vault copy integrations in Figma and GitLab.</p>
+            </div>
+            
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">04/2024 — 10/2025</div>
+              <h4 class="timeline-title">Sr Specialist - UX Content & Product Research</h4>
+              <div class="timeline-company">WiseTech Global</div>
+              <p class="timeline-desc">Owned copy decisions and structured guidelines for international logistics software. Designed user onboarding flows and error copy, producing a 25% drop in service tickets and a 30% speed-to-value boost.</p>
+            </div>
+            
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">11/2021 — 03/2024</div>
+              <h4 class="timeline-title">Sr Specialist - Product Content Strategy</h4>
+              <div class="timeline-company">Blume Global</div>
+              <p class="timeline-desc">Led content strategy roadmaps for logistics B2B SaaS applications, establishing guidelines that deflected inquiries by 15% and mentoring junior writers in Agile sprints.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Contact Section --- -->
+  <section id="contact" class="fade-in">
+    <div class="container">
+      <h2 class="section-title">Let's Collaborate</h2>
+      <p class="section-subtitle">Looking for senior content designers or interested in talking about GenAI UX writing pipelines? Let's connect.</p>
+      
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div>
+            <p class="contact-info-text">I am currently open to senior UX content roles, design system alignments, and consulting workflows. Located in Bangalore, India (Immediate availability for Hybrid/Remote setups).</p>
+            
+            <div class="contact-channels">
+              <div class="contact-method">
+                <div class="contact-icon-box" aria-hidden="true">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-method-title">Email</div>
+                  <a href="mailto:Rajwar88@live.com" class="contact-method-value">Rajwar88@live.com</a>
+                </div>
+              </div>
+              
+              <div class="contact-method">
+                <div class="contact-icon-box" aria-hidden="true">
+                  <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-method-title">Location</div>
+                  <span class="contact-method-value">Bangalore, Karnataka, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/prakash-rajwar88/" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="LinkedIn Profile">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+            <a href="https://prakash92.netlify.app/" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="Netlify Portfolio">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <form id="portfolio-contact-form" class="contact-form" action="#" method="POST" novalidate>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="form-name" class="form-label">Full Name</label>
+              <input type="text" id="form-name" class="form-control" placeholder="Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="form-email" class="form-label">Email Address</label>
+              <input type="email" id="form-email" class="form-control" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-subject" class="form-label">Subject</label>
+            <input type="text" id="form-subject" class="form-control" placeholder="UX Content Design Role" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-message" class="form-label">Your Message</label>
+            <textarea id="form-message" class="form-control" placeholder="Tell me a bit about your product and copywriting challenges..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--border-radius-sm);">
+            <span>Send Message</span>
+            <svg class="btn-arrow" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Footer --- -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-copyright">
+        &copy; 2026 Prakash Rajwar. All rights reserved. Designed for professional portfolios.
+      </div>
+      <div style="font-size: 0.9rem; color: var(--text-muted);">
+        Built with static HTML, CSS & Vanilla JS. Hosted on GitHub Pages.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
